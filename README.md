@@ -11,6 +11,8 @@ Sistema de gerenciamento de biblioteca pessoal desenvolvido com Spring Boot.
 * **Thymeleaf** - Templates HTML
 * **Bootstrap 5** - Interface responsiva
 * **JaCoCo** - Cobertura de testes
+* **Docker / Docker Compose** - Banco de dados local containerizado
+* **GitHub Actions** - Integração contínua (build e testes automatizados)
 
 ## Estrutura do Projeto
 * `src/main/java/com/biblioteca/`
@@ -73,3 +75,14 @@ Se quiser conectar no MySQL Workbench, use:
 * Port: `3307`
 * User: `biblioteca`
 * Password: `biblioteca123`
+
+## Qualidade e testes
+
+* Testes automatizados com JUnit 5 e Testcontainers (banco MySQL real via Docker).
+* Cobertura de código medida com JaCoCo.
+* Pipeline de integração contínua no GitHub Actions executando build e testes a cada push.
+
+## Autor
+
+**Flávio de Araújo Silva** — desenvolvedor back-end Java
+[GitHub](https://github.com/FlavioADS) · [LinkedIn](https://www.linkedin.com/in/flavioads)
